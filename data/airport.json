@@ -4,12 +4,12 @@
   "station_name": "Chennai Airport",
   "source": "NOAA Aviation Weather Center",
   "source_url": "https://aviationweather.gov/api/data/metar?ids=VOMM&format=json",
-  "observed_at_utc": "2026-12-27T16:00:00+00:00",
-  "fetched_at_utc": "2026-12-27T16:06:30.200003+00:00",
-  "temperature_c": 27,
-  "wind_kmh": 14.8,
+  "observed_at_utc": "2026-12-27T20:30:00+00:00",
+  "fetched_at_utc": "2026-12-27T20:38:19.860717+00:00",
+  "temperature_c": 26,
+  "wind_kmh": 3.7,
   "visibility_statute_miles": 3.73,
-  "altimeter_hpa": 1015,
-  "raw_report": "METAR VOMM 271600Z 08008KT 6000 SCT020 SCT100 27/24 Q1015 NOSIG",
+  "altimeter_hpa": 1014,
+  "raw_report": "METAR VOMM 272030Z VRB02KT 6000 FEW020 SCT100 26/24 Q1014 NOSIG",
   "note": "Airport-local observation, not citywide ground truth. No rainfall total or forecast accuracy inferred."
 }
